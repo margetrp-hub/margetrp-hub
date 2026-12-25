@@ -28,11 +28,6 @@ A browser-first image creation workstation for OpenAI-compatible APIs and gatewa
 
 It brings prompts, reference images, generation settings, canvas iteration, queues, and history into one focused workspace instead of spreading the workflow across multiple tools.
 
-### [GPT Account Manager](https://github.com/margetrp-hub/gpt-account-manager)
-
-A self-hosted operations workspace for mailbox intake, maintenance flows, queue handling, and account support tooling.
-
-This project is more operations-oriented than the image workbench, so I treat deployment boundaries, data handling, and environment separation as first-class concerns.
 
 ## What I care about
 
